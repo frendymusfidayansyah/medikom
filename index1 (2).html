@@ -1,0 +1,1244 @@
+<!doctype html>
+<html lang="id" class="h-full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>MEDIKOM SMAN 2 JAKARTA</title>
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html,
+    body{
+      height:100%;
+      scroll-behavior:smooth;
+    }
+
+    :root{
+      --bg:#ffffff;
+      --surface:#009000;
+      --text:#009000;
+      --accent:#ff3b30;
+      --secondary:#ff8c42;
+    }
+
+    body{
+      background:var(--bg);
+      color:var(--text);
+      font-family:'DM Sans',sans-serif;
+      overflow-x:hidden;
+    }
+
+    @keyframes fadeUp{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes glowPulse{
+      0%,100%{
+        box-shadow:0 0 20px rgba(255, 255, 255,);
+      }
+      50%{
+        box-shadow:0 0 40px rgba(255,59,48,0.6);
+      }
+    }
+
+    @keyframes marquee{
+      from{
+        transform:translateX(0);
+      }
+      to{
+        transform:translateX(-50%);
+      }
+    }
+
+    .anim-fade{
+      animation:fadeUp .8s ease both;
+    }
+
+    .anim-fade-d1{
+      animation:fadeUp .8s ease .1s both;
+    }
+
+    .anim-fade-d2{
+      animation:fadeUp .8s ease .2s both;
+    }
+
+    .anim-fade-d3{
+      animation:fadeUp .8s ease .3s both;
+    }
+
+    .card-hover{
+      transition:.4s ease;
+    }
+
+    .card-hover:hover{
+      transform:translateY(-10px) scale(1.02);
+    }
+
+    .card-hover:hover img{
+      transform:scale(1.08);
+    }
+
+    .glow-btn{
+      animation:glowPulse 2s ease infinite;
+    }
+
+    .scroll-section{
+      opacity:0;
+      transform:translateY(30px);
+      transition:.7s ease;
+    }
+
+    .scroll-section.visible{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    .marquee-container{
+      width:100%;
+      overflow:hidden;
+      border-top:1px solid #009000;
+      border-bottom:1px solid #009000;
+      padding:14px 0;
+      background:#ffffff;
+    }
+
+    .marquee-track{
+      display:flex;
+      width:max-content;
+      animation:marquee 18s linear infinite;
+    }
+
+    .marquee-track span{
+      font-family:'Syne',sans-serif;
+      font-weight:800;
+      font-size:1.1rem;
+      letter-spacing:6px;
+      text-transform:uppercase;
+      padding:0 40px;
+      white-space:nowrap;
+    }
+
+    .marquee-track:hover{
+      animation-play-state:paused;
+    }
+
+    .divider-line{
+      height:2px;
+      background:linear-gradient(
+        90deg,
+        transparent,
+        var(--accent),
+        transparent
+      );
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav style="
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:rgba(255, 255, 255);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,255,255,.05);
+  ">
+
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <div class="flex items-center gap-3">
+
+        <span style="
+          font-family:'Syne',sans-serif;
+          font-weight:800;
+          font-size:1.2rem;
+          letter-spacing:2px;
+        ">
+          MEDIKOM SMAN 2 JAKARTA
+        </span>
+
+      </div>
+
+      <div class="hidden md:flex gap-8 text-sm" style="opacity:.7;">
+
+        <a href="#about">Tentang</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#prestasi">Prestasi</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+  <section style="
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+  ">
+
+    <div style="
+      position:absolute;
+      top:-20%;
+      right:-10%;
+      width:500px;
+      height:500px;
+      background:radial-gradient(circle,rgba(255,59,48,.15),transparent 70%);
+    "></div>
+
+    <div class="max-w-6xl mx-auto px-6 py-20 text-center relative z-10">
+
+      <div class="anim-fade" style="
+        display:inline-block;
+        padding:6px 18px;
+        border:1px solid rgba(255,59,48,.4);
+        border-radius:999px;
+        font-size:.8rem;
+        letter-spacing:3px;
+        text-transform:uppercase;
+        margin-bottom:1.5rem;
+      ">
+        MPLS 2026 / 2027
+      </div>
+
+      <h1 class="anim-fade-d1" style="
+        font-family:'Syne',sans-serif;
+        font-weight:800;
+        font-size:clamp(3rem,8vw,7rem);
+        line-height:.95;
+        letter-spacing:-2px;
+      ">
+        MEDIA INFORMASI DAN KOMUNIKASI
+      </h1>
+
+      <p class="anim-fade-d2" style="
+        font-size:clamp(1.1rem,2.5vw,1.6rem);
+        opacity:.6;
+        margin-top:1rem;
+        letter-spacing:4px;
+        text-transform:uppercase;
+      ">
+        SMA NEGERI 2 JAKARTA
+      </p>
+
+      <p class="anim-fade-d3" style="
+        font-size:clamp(1rem,2vw,1.3rem);
+        margin-top:2rem;
+        max-width:600px;
+        margin-left:auto;
+        margin-right:auto;
+        opacity:.8;
+        line-height:1.7;
+      ">
+        Bergabunglah bersama kami dan eksplorasi dunia,
+        asah kreativitas, dan wawasanmu!
+      </p>
+
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSfIPfZCa9uxzalwv5XSw-8NGqNqaLrbBCY-aoQIiCyfk3rMOA/viewform?usp=header"
+        target="_blank"
+        class="glow-btn inline-flex items-center gap-3 mt-10 px-10 py-4 rounded-xl bg-red-500 text-white font-bold text-lg"
+      >
+
+        Gabung Sekarang
+
+        <i data-lucide="arrow-right"></i>
+
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-container">
+
+    <div class="marquee-track">
+
+      <span>
+        MEDIKOM ✦ MEDIKOM ✦ MEDIKOM ✦
+      </span>
+
+      <span>
+        MEDIKOM ✦ MEDIKOM ✦ MEDIKOM ✦
+      </span>
+
+      <span>
+        MEDIKOM ✦ MEDIKOM ✦ MEDIKOM ✦
+      </span>
+
+    </div>
+
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="scroll-section">
+
+    <div class="max-w-5xl mx-auto px-6 py-24">
+
+      <div class="flex flex-col md:flex-row gap-12 items-center">
+
+        <div class="flex-1">
+
+          <p style="
+            color:var(--accent);
+            font-weight:700;
+            font-size:.85rem;
+            letter-spacing:4px;
+            text-transform:uppercase;
+            margin-bottom:.75rem;
+          ">
+            TENTANG KAMI
+          </p>
+
+          <h2 style="
+            font-family:'Syne',sans-serif;
+            font-weight:800;
+            font-size:clamp(2rem,4vw,3rem);
+            line-height:1.1;
+          ">
+            Apa itu Sub-Organisasi MEDIKOM?
+          </h2>
+
+          <div class="divider-line my-6" style="max-width:80px;"></div>
+
+          <p style="
+            opacity:.75;
+            line-height:1.9;
+            font-size:1.05rem;
+          ">
+            MEDIA INFORMASI DAN KOMUNIKASI SMAN 2 JAKARTA ATAU DISINGKAT MEDIKOM adalah Sub-Organisasi yang berada di sekolah SMAN 2 JAKARTA 
+            yang memadukan sistem organisasi dengan teknologi modern untuk mengembangkan kreativitas,
+            wawasan, serta minat dan bakat siswa/i.
+          </p>
+
+        </div>
+
+        <div style="
+          width:280px;
+          height:320px;
+          background:var(--surface);
+          border-radius:20px;
+          overflow:hidden;
+          border:1px solid rgba(255,255,255,.06);
+        ">
+
+          <img
+            src="foto1.jpg"
+            alt="Foto MEDIKOM SMAN 2 JAKARTA"
+            style="
+              width:100%;
+              height:100%;
+              object-fit:cover;
+            "
+          >
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- PROFIL KEPALA SEKOLAHI -->
+  <section id="kepala-sekolah" class="scroll-section">
+
+    <div class="max-w-5xl mx-auto px-6 py-24">
+
+      <div class="flex flex-col md:flex-row gap-12 items-center">
+
+        <!-- FOTO -->
+        <div style="
+          width:280px;
+          height:340px;
+          background:var(--surface);
+          border-radius:20px;
+          overflow:hidden;
+          border:1px solid rgba(255,255,255,.06);
+          flex-shrink:0;
+        ">
+
+          <img
+            src="kepalasekolah.jpg"
+            alt="PEMBINA MEDIKOM"
+            style="
+              width:100%;
+              height:100%;
+              object-fit:cover;
+            "
+          >
+
+        </div>
+
+        <!-- TEKS -->
+        <div class="flex-1">
+
+          <p style="
+            color:var(--accent);
+            font-weight:700;
+            font-size:.85rem;
+            letter-spacing:4px;
+            text-transform:uppercase;
+            margin-bottom:.75rem;
+          ">
+            PROFIL PEMBINA MEDIKOM
+          </p>
+
+          <h2 style="
+            font-family:'Syne',sans-serif;
+            font-weight:800;
+            font-size:clamp(2rem,4vw,3rem);
+            line-height:1.1;
+          ">
+            DWI CHANDRA KUSWORO
+          </h2>
+
+          <div class="divider-line my-6" style="max-width:80px;"></div>
+
+          <p style="
+            opacity:.75;
+            line-height:1.9;
+            font-size:1.05rem;
+          ">
+            PEMBINA SUB-ORGANISASI MEDIKOM memiliki dedikasi tinggi dalam
+            membangun pendidikan berkualitas, berkarakter, serta
+            berorientasi pada perkembangan teknologi dan kreativitas siswa.
+            Dengan pengalaman yang luas di bidang pendidikan, beliau terus
+            mendorong terciptanya lingkungan belajar yang nyaman, inovatif,
+            dan berprestasi.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- PROFIL WAKIL KEPALA SEKOLAH -->
+<section id="wakil-kepala-sekolah" class="scroll-section">
+
+  <div class="max-w-5xl mx-auto px-6 py-24">
+
+    <div class="flex flex-col md:flex-row gap-12 items-center">
+
+      <!-- TEKS -->
+      <div class="flex-1">
+
+        <p style="
+          color:var(--accent);
+          font-weight:700;
+          font-size:.85rem;
+          letter-spacing:4px;
+          text-transform:uppercase;
+          margin-bottom:.75rem;
+        ">
+          PROFIL KETUA MEDIKOM
+        </p>
+
+        <h2 style="
+          font-family:'Syne',sans-serif;
+          font-weight:800;
+          font-size:clamp(2rem,4vw,3rem);
+          line-height:1.1;
+        ">
+          CALLYSTHA AURELLIA
+        </h2>
+
+        <div class="divider-line my-6" style="max-width:80px;"></div>
+
+        <p style="
+          opacity:.75;
+          line-height:1.9;
+          font-size:1.05rem;
+        ">
+          KETUA SUB-ORGANISASI MEDIKOM yang sangat berperan aktif dalam
+          mendukung pengelolaan Sub-Organisasi, meningkatkan kualitas
+          pembelajaran, serta mengembangkan berbagai program yang
+          mendorong prestasi dan karakter siswa.
+        </p>
+
+      </div>
+
+      <!-- FOTO -->
+      <div style="
+        width:280px;
+        height:340px;
+        background:var(--surface);
+        border-radius:20px;
+        overflow:hidden;
+        border:1px solid rgba(255,255,255,.06);
+        flex-shrink:0;
+      ">
+
+        <img
+          src="wakilkepalasekolah.jpg"
+          alt="Wakil Kepala Sekolah"
+          style="
+            width:100%;
+            height:100%;
+            object-fit:cover;
+          "
+        >
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  <!-- DIVISI -->
+  <section id="fasilitas" class="scroll-section">
+
+    <div class="max-w-6xl mx-auto px-6 py-24">
+
+      <div class="text-center mb-16">
+
+        <p style="
+          color:var(--accent);
+          font-weight:700;
+          font-size:.85rem;
+          letter-spacing:4px;
+          text-transform:uppercase;
+          margin-bottom:.75rem;
+        ">
+          FASILITAS
+        </p>
+
+        <h2 style="
+          font-family:'Syne',sans-serif;
+          font-weight:800;
+          font-size:clamp(2rem,4vw,3rem);
+        ">
+          Fasilitas Terbaik!
+        </h2>
+
+      </div>
+
+      <div
+        id="divisi-grid"
+        class="grid grid-cols-1 md:grid-cols-2 gap-7"
+      ></div>
+
+    </div>
+
+  </section>
+
+  <!-- KEGIATAN -->
+  <section id="prestasi" class="scroll-section">
+
+    <div class="max-w-6xl mx-auto px-6 py-24">
+
+      <!-- TITLE -->
+      <div class="text-center mb-16">
+
+        <p style="
+          color:var(--secondary);
+          font-weight:700;
+          font-size:.85rem;
+          letter-spacing:4px;
+          text-transform:uppercase;
+          margin-bottom:.75rem;
+        ">
+          PRESTASI SUB-ORGANISASI MEDIKOM
+        </p>
+
+        <h2 style="
+          font-family:'Syne',sans-serif;
+          font-weight:800;
+          font-size:clamp(2rem,4vw,3rem);
+        ">
+          Prestasi & Keunggulan Kami
+        </h2>
+
+      </div>
+
+      <!-- GRID -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- PRESTASI -->
+        <div style="
+          background:var(--surface);
+          border:1px solid rgba(255,255,255,.06);
+          border-radius:24px;
+          padding:2rem;
+        ">
+
+          <h3 style="
+            font-family:'Syne',sans-serif;
+            font-size:1.8rem;
+            font-weight:800;
+            margin-bottom:1.5rem;
+            color: #ffffff;
+          ">
+            🏆 Prestasi MEDIKOM
+          </h3>
+
+          <div style="
+            display:flex;
+            flex-direction:column;
+            gap:1rem;
+          ">
+
+            <div class="card-hover" style="
+              padding:1.2rem;
+              border-radius:18px;
+              background:rgba(255,255,255,.03);
+              border:1px solid rgba(255,255,255,.05);
+            ">
+
+              <h4 style="
+                font-weight:700;
+                margin-bottom:.5rem;
+                color: #ffffff;
+              ">
+                Juara 1 Best Micro Film Award - Inspiring Indonesia 2025
+              </h4>
+
+              <p style="
+                opacity:.65;
+                line-height:1.7;
+                color: #ffffff;
+              ">
+                Berhasil meraih penghargaan tingkat nasional
+                dalam bidang pembuatan Micro Film.
+              </p>
+
+            </div>
+
+            <div class="card-hover" style="
+              padding:1.2rem;
+              border-radius:18px;
+              background:rgba(255,255,255,.03);
+              border:1px solid rgba(255,255,255,.05);
+            ">
+
+              <h4 style="
+                font-weight:700;
+                margin-bottom:.5rem;
+                color: #ffffff;
+              ">
+                Best Nasional Student Short Fiction - Imac Film Festival
+              </h4>
+
+              <p style="
+                opacity:.65;
+                line-height:1.7;
+                color: #ffffff;
+              ">
+                Siswa berhasil memenangkan lomba fotografi tingkat provinsi.
+              </p>
+
+            </div>
+
+            <div class="card-hover" style="
+              padding:1.2rem;
+              border-radius:18px;
+              background:rgba(255,255,255,.03);
+              border:1px solid rgba(255,255,255,.05);
+            ">
+
+              <h4 style="
+                font-weight:700;
+                margin-bottom:.5rem;
+                color: #ffffff;
+
+              ">
+                Sub-Organisasi Terbaik 2025
+              </h4>
+
+              <p style="
+                opacity:.65;
+                line-height:1.7;
+                color: #ffffff;
+
+              ">
+                Mendapat penghargaan atas inovasi pembelajaran berbasis teknologi.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- KEUNGGULAN -->
+        <div style="
+          background:
+            linear-gradient(
+              135deg,
+              rgba(255,59,48,.12),
+              rgba(255,140,66,.06)
+            );
+
+          border:1px solid rgba(255,255,255,.06);
+          border-radius:24px;
+          padding:2rem;
+        ">
+
+          <h3 style="
+            font-family:'Syne',sans-serif;
+            font-size:1.8rem;
+            font-weight:800;
+            margin-bottom:1.5rem;
+          ">
+            ✨ Keunggulan MEDIKOM
+          </h3>
+
+          <div style="
+            display:flex;
+            flex-direction:column;
+            gap:1rem;
+          ">
+
+            <div class="card-hover" style="
+              padding:1.2rem;
+              border-radius:18px;
+              background:rgba(255,255,255,.04);
+              border:1px solid rgba(255,255,255,.05);
+            ">
+
+              <h4 style="
+                font-weight:700;
+                margin-bottom:.5rem;
+              ">
+                📚 Pendidikan Modern
+              </h4>
+
+              <p style="
+                opacity:.7;
+                line-height:1.7;
+              ">
+                Menggabungkan nilai organisasi dengan teknologi modern.
+              </p>
+
+            </div>
+
+            <div class="card-hover" style="
+              padding:1.2rem;
+              border-radius:18px;
+              background:rgba(255,255,255,.04);
+              border:1px solid rgba(255,255,255,.05);
+            ">
+
+              <h4 style="
+                font-weight:700;
+                margin-bottom:.5rem;
+              ">
+                💻 Fasilitas Lengkap
+              </h4>
+
+              <p style="
+                opacity:.7;
+                line-height:1.7;
+              ">
+                Ruangan modern, ruangan nyaman, dan fasilitas digital lengkap.
+              </p>
+
+            </div>
+
+            <div class="card-hover" style="
+              padding:1.2rem;
+              border-radius:18px;
+              background:rgba(255,255,255,.04);
+              border:1px solid rgba(255,255,255,.05);
+            ">
+
+              <h4 style="
+                font-weight:700;
+                margin-bottom:.5rem;
+              ">
+                🎨 Pengembangan Kreativitas
+              </h4>
+
+              <p style="
+                opacity:.7;
+                line-height:1.7;
+              ">
+                Mendukung bakat siswa dalam bidang media dan teknologi kreatif.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- VIDEO -->
+      <h2 style="
+        font-family:'Syne',sans-serif;
+        font-weight:800;
+        font-size:clamp(2rem,4vw,3rem);
+        text-align:center;
+        margin-top:70px;
+      ">
+        Video Tentang Kami
+      </h2>
+
+      <div style="
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        margin-top:50px;
+      ">
+
+        <div style="
+          width:100%;
+          max-width:900px;
+          padding:14px;
+          border-radius:28px;
+
+          background:
+            linear-gradient(
+              135deg,
+              rgba(255,59,48,.25),
+              rgba(255,140,66,.12)
+            );
+
+          border:1px solid rgba(255,255,255,.08);
+
+          box-shadow:
+            0 0 40px rgba(255,59,48,.18),
+            0 0 100px rgba(255,140,66,.08);
+
+          backdrop-filter:blur(10px);
+        ">
+
+          <div style="
+            position:relative;
+            width:100%;
+            aspect-ratio:16/9;
+            overflow:hidden;
+            border-radius:20px;
+          ">
+
+            
+            <iframe width="900" height="480" src="https://www.youtube.com/embed/KC2GR4jNRHQ?si=yKImKI-HnbGbBucn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+    <!-- CONTACT PERSON -->
+  <section id="contact" class="scroll-section">
+
+    <div class="max-w-6xl mx-auto px-6 py-24">
+
+      <!-- TITLE -->
+      <div class="text-center mb-16">
+
+        <p style="
+          color:var(--accent);
+          font-weight:700;
+          font-size:.85rem;
+          letter-spacing:4px;
+          text-transform:uppercase;
+          margin-bottom:.75rem;
+        ">
+          CONTACT PERSON
+        </p>
+
+        <h2 style="
+          font-family:'Syne',sans-serif;
+          font-weight:800;
+          font-size:clamp(2rem,4vw,3rem);
+        ">
+          Hubungi Kami
+        </h2>
+
+        <p style="
+          opacity:.7;
+          margin-top:1rem;
+          max-width:600px;
+          margin-left:auto;
+          margin-right:auto;
+          line-height:1.8;
+        ">
+          Jika ada pertanyaan mengenai pendaftaran atau informasi sekolah,
+          silakan hubungi kami melalui kontak berikut.
+        </p>
+
+      </div>
+
+      <!-- GRID -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7">
+
+        <!-- WHATSAPP -->
+        <a
+          href="https://wa.me/+6288289902828"
+          target="_blank"
+          class="card-hover"
+          style="
+            background:var(--surface);
+            border:1px solid rgba(255,255,255,.06);
+            border-radius:24px;
+            padding:2rem;
+            text-decoration:none;
+            color:inherit;
+          "
+        >
+
+          <div style="
+            width:70px;
+            height:70px;
+            border-radius:18px;
+            background:rgba(37,211,102,.15);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            margin-bottom:1.5rem;
+          ">
+            <i data-lucide="message-circle" style="width:34px;height:34px;color:#25D366;"></i>
+          </div>
+
+          <h3 style="
+            font-family:'Syne',sans-serif;
+            font-size:1.4rem;
+            font-weight:700;
+            margin-bottom:.7rem;
+            color: #ffffff;
+
+          ">
+            WhatsApp
+          </h3>
+
+          <p style="opacity:.7;
+            color: #ffffff;
+            ">
+
+            +62 882-8990-2828
+          </p>
+
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a
+          href="https://instagram.com/medikomsmandu"
+          target="_blank"
+          class="card-hover"
+          style="
+            background:var(--surface);
+            border:1px solid rgba(255,255,255,.06);
+            border-radius:24px;
+            padding:2rem;
+            text-decoration:none;
+            color:inherit;
+          "
+        >
+
+          <div style="
+            width:70px;
+            height:70px;
+            border-radius:18px;
+            background:rgba(225,48,108,.15);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            margin-bottom:1.5rem;
+          ">
+            <i data-lucide="instagram" style="width:34px;height:34px;color:#E1306C;"></i>
+          </div>
+
+          <h3 style="
+            font-family:'Syne',sans-serif;
+            font-size:1.4rem;
+            font-weight:700;
+            margin-bottom:.7rem;
+            color: #ffffff;
+
+          ">
+            Instagram
+          </h3>
+
+          <p style="opacity:.7;
+          color: #ffffff;
+          ">
+            @medikomsmandu
+          </p>
+
+        </a>
+
+        <!-- YOUTUBE -->
+        <a
+          href="https://youtube.com/@medikomsman2jakarta?si=D04X61Zg6Kb_jhIc"
+          target="_blank"
+          class="card-hover"
+          style="
+            background:var(--surface);
+            border:1px solid rgba(255,255,255,.06);
+            border-radius:24px;
+            padding:2rem;
+            text-decoration:none;
+            color:inherit;
+          "
+        >
+
+          <div style="
+            width:70px;
+            height:70px;
+            border-radius:18px;
+            background:rgba(24,119,242,.15);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            margin-bottom:1.5rem;
+          ">
+            <i data-lucide="youtube" style="width:34px;height:34px;color:#f21818;"></i>
+          </div>
+
+          <h3 style="
+            font-family:'Syne',sans-serif;
+            font-size:1.4rem;
+            font-weight:700;
+            margin-bottom:.7rem;
+            color: #ffffff;
+
+          ">
+            youtube
+          </h3>
+
+          <p style="opacity:.7;
+          color: #ffffff;
+          ">
+            MEDIKOM SMA NEGERI 2 JAKARTA
+          </p>
+
+        </a>
+
+        <!-- WHATSAPP -->
+        <a
+          href="https://wa.me/+6287808785834"
+          target="_blank"
+          class="card-hover"
+          style="
+            background:var(--surface);
+            border:1px solid rgba(255,255,255,.06);
+            border-radius:24px;
+            padding:2rem;
+            text-decoration:none;
+            color:inherit;
+          "
+        >
+
+          <div style="
+            width:70px;
+            height:70px;
+            border-radius:18px;
+            background:rgba(37,211,102,.15);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            margin-bottom:1.5rem;
+          ">
+            <i data-lucide="message-circle" style="width:34px;height:34px;color:#25D366;"></i>
+          </div>
+
+          <h3 style="
+            font-family:'Syne',sans-serif;
+            font-size:1.4rem;
+            font-weight:700;
+            margin-bottom:.7rem;
+            color: #ffffff;
+
+          ">
+            WhatsApp
+          </h3>
+
+          <p style="opacity:.7;
+            color: #ffffff;
+            ">
+
+           +62 878-0878-5834
+          </p>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- FOOTER -->
+  <footer style="
+    border-top:1px solid rgba(255,255,255,.05);
+    padding:2rem 0;
+  ">
+
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+      <h3 style="
+        font-family:'Syne',sans-serif;
+        font-weight:800;
+        letter-spacing:3px;
+      ">
+        MEDIKOM SMA NEGERI 2 JAKARTA
+      </h3>
+
+      <p style="
+        opacity:.4;
+        margin-top:.5rem;
+      ">
+        © 2026 MEDIKOM SMAN 2 JAKARTA
+      </p>
+
+    </div>
+
+  </footer>
+
+  <script>
+
+    // DATA DIVISI
+    const divisiData = [
+
+      {
+        image:"Ruang Medikom.jpg",
+        name:"RUANGAN SUB-ORGANISASI MEDIKOM",
+        color:"#ffffff",
+        desc:"Ruang Media Informasi dan Komunikasi sekolah ini merupakan pusat kegiatan kreatif yang mendukung seluruh aktivitas dokumentasi, publikasi, dan komunikasi sekolah. Di dalamnya tersedia komputer ganda untuk editing video, desain grafis, dan pengelolaan konten digital, serta perangkat audio seperti sound mixer untuk produksi podcast, rekaman suara, dan pengumuman resmi. Lemari arsip besi digunakan untuk menyimpan dokumen penting, sedangkan lemari kaca menampilkan piala, medali, dan sertifikat sebagai simbol prestasi dan kebanggaan sekolah. Dengan tata letak sederhana namun fungsional, ruangan ini menjadi tempat lahirnya berita, video, dan konten kreatif yang memperkuat identitas sekolah sekaligus menjadi wadah pengembangan bakat siswa di bidang teknologi informasi dan komunikasi. Ruangan ini bukan hanya sekadar tempat kerja, tetapi juga ruang inspirasi yang mencerminkan semangat kolaborasi, inovasi, dan dedikasi sekolah dalam menyebarkan informasi positif kepada seluruh warga sekolah dan masyarakat luas."
+      },
+
+      {
+        image:"Kamera.png",
+        name:"Kamera",
+        color:"#ffffff",
+        desc:"Canon EOS 3000D di kiri atas adalah kamera DSLR dengan bodi besar dan lensa terpisah yang dirancang untuk menghasilkan foto berkualitas tinggi dengan kontrol manual penuh, sangat cocok digunakan dalam dokumentasi resmi atau pemotretan detail; Canon EOS M100 di kiri bawah adalah kamera mirrorless berwarna perak dengan desain ringkas dan ringan, memudahkan mobilitas serta ideal untuk pembuatan konten kreatif seperti vlog, foto kegiatan sehari-hari, dan publikasi digital; sementara Sony A5000 di sebelah kanan adalah kamera mirrorless hitam dengan lensa standar E 3.5–5.6/PZ 16–50 OSS yang praktis dan fleksibel, mendukung pengambilan gambar maupun video dengan cepat, sehingga sering dipakai untuk liputan acara atau dokumentasi spontan."
+      },
+
+      {
+        image:"ILUSTRASI.png",
+        name:"Id Card",
+        color:"#ffffff",
+        desc:"ID card yang telah dibuat untuk MEDIKOM SMAN 2 Jakarta di atas adalah ILUSTRASI dan kurang lebih tampil dengan desain kreatif berorientasi portrait. Bagian atas menampilkan logo sekolah dan tulisan MEDIKOM SMAN 2 Jakarta dengan warna cerah yang menegaskan identitas unit. Latar belakang dihiasi ikon-ikon media seperti kamera, mikrofon, dan filmstrip untuk menonjolkan nuansa multimedia. Di tengah terdapat foto pemilik kartu (ABC) dengan bingkai berwarna gradasi yang menarik. Tepat di bawah foto, nama ABC ditulis besar dan jelas, diikuti jabatan Tim Media Kreatif pada banner berwarna kontras. Bagian bawah dihiasi elemen dekoratif berupa ikon media tambahan seperti kamera video, megafon, musik, dan tombol play, sehingga keseluruhan desain mencerminkan semangat modern, kreatif, dan profesional sebagai identitas resmi tim media sekolah."
+      },
+
+      {
+        image:"alat.jpg",
+        name:"Komputer, Microphone dan Mixer",
+        color:"#ffffff",
+        desc:"Foto ini menampilkan sebuah meja kerja media dengan dua monitor komputer yang berfungsi untuk pengolahan data, editing visual, dan pengendalian perangkat lunak produksi, sebuah audio mixer dengan banyak slider dan tombol yang digunakan untuk mengatur kualitas suara, menyeimbangkan level audio, serta menghubungkan berbagai sumber suara dalam proses produksi, dan sebuah microphone yang menjadi perangkat utama untuk merekam suara, wawancara, maupun kebutuhan siaran, sehingga kombinasi ketiganya menghadirkan sistem kerja terintegrasi yang mendukung dokumentasi, editing multimedia, produksi konten kreatif, pengelolaan komunikasi, serta penyiaran audio-visual secara profesional, efisien, dan berkualitas tinggi."
+      }
+
+    ];
+
+    // RENDER DIVISI
+    const divisiGrid = document.getElementById("divisi-grid");
+
+    divisiData.forEach(d => {
+
+      divisiGrid.innerHTML += `
+
+        <div class="card-hover"
+          style="
+            background:var(--surface);
+            border:1px solid rgba(255,255,255,.06);
+            border-radius:22px;
+            overflow:hidden;
+          "
+        >
+
+          <div style="
+            width:100%;
+            height:250px;
+            overflow:hidden;
+          ">
+
+            <img
+              src="${d.image}"
+              alt="${d.name}"
+              style="
+                width:100%;
+                height:100%;
+                object-fit:cover;
+                transition:.5s ease;
+              "
+            >
+
+          </div>
+
+          <div style="padding:1.7rem;">
+
+          <h3 style="
+            font-family:'Syne',sans-serif;
+            font-weight:700;
+            font-size:1.5rem;
+            margin-bottom:.8rem;
+            color:${d.color || 'inherit'};
+          ">
+            ${d.name}
+          </h3>
+
+            <p style="
+              opacity:.7;
+              line-height:1.8;
+              font-size:.96rem;
+              color:${d.color || 'inherit'};
+            ">
+              ${d.desc}
+            </p>
+
+          </div>
+
+        </div>
+
+      `;
+
+    });
+
+    // SCROLL REVEAL
+    const observer = new IntersectionObserver((entries) => {
+
+      entries.forEach(e => {
+
+        if(e.isIntersecting){
+          e.target.classList.add("visible");
+        }
+
+      });
+
+    }, {
+      threshold:.1
+    });
+
+    document
+      .querySelectorAll(".scroll-section")
+      .forEach(s => observer.observe(s));
+
+    // ICONS
+    lucide.createIcons();
+
+  </script>
+
+</body>
+</html>
